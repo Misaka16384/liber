@@ -13,7 +13,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-ENTRY_VERSION = "4.0.0"
+ENTRY_VERSION = "4.0.1"
 
 
 def _resolve_scripts_dir() -> Path:

@@ -35,7 +35,7 @@ from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
 
-ENGINE_VERSION = "4.0.0"
+ENGINE_VERSION = "4.0.1"
 SKILL_DIR = Path(__file__).resolve().parent.parent
 TOOLS_DIR = SKILL_DIR / "scripts" / "tools"
 REFS_DIR = SKILL_DIR / "references"

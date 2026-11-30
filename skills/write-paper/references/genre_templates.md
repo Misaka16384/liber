@@ -12,9 +12,6 @@ A physicist from a neighbouring field should be able to answer four questions af
 introduction: **what is the question, why does it matter, how far did earlier work get, and what is new here.**
 Most of what follows serves those four answers.
 
-- **Question before formalism.** Open with the physical puzzle, then introduce the objects needed to state it.
-- **History as a story.** Earlier work is a sequence of questions and partial answers that leads to this one:
-  who asked what, what they found, what they left open. A list of citations is not a history.
 - **Words before formulas.** Say what a result means and why it should be true, then give the formula.
 - **One concrete model early.** A Hamiltonian the reader can write down anchors every abstract statement.
 - **Each new symbol, once, when it first appears**, with a sentence on what it does physically.
@@ -22,6 +19,38 @@ Most of what follows serves those four answers.
   every sentence that mentions the result; in the abstract and the introduction, plain words that do not
   claim more than the theorem are enough.
 - **Prior work vs. this work.** Say clearly what was known and what is new, and credit others precisely.
+
+---
+
+## Narrative flow (notes, not rules)
+
+- **Familiar frame, broken expectation.** Anchor the title and opening in a physical motif a neighbouring-field
+  reader already knows (symmetry-protected phases, Kramers--Wannier duality, Mermin--Wagner, fault-tolerant
+  readout distance), then show where the naive expectation breaks; do not open with coined algebraic jargon.
+- **The reader's puzzle before our machinery.** Open with the physical tension the reader already cares about,
+  not a feature list of algebraic tools constructed or lemmas proved here; let the formalism enter as what is
+  needed to resolve that tension.
+- **`But` and `therefore`, never `and then`.** Earlier work is a sequence of questions and partial answers, not a
+  citation list: link historical steps in the introduction and logical beats in the body by conflict (*however /
+  yet*: the boundary or counterexample an earlier method hits) or consequence (*therefore*: the question or
+  mechanism forced next), rather than *X did A, and then Y did B*.
+- **Picturable mechanism and fast orientation.** Long stretches of abstract algebra break reader tracking; ground
+  the core mechanism in a microscopic physical process the reader can picture in motion, paired with a
+  self-contained abstract and an early Fig.~1 that shows the mechanism at a glance.
+- **Chekhov's gun for main-text notation.** Every coined term, classification, or symbol introduced in the first
+  half of the main text should do real work in a main theorem, the core mechanism, or a figure; distinctions used
+  only inside proofs belong in the Supplemental Material or appendices.
+- **One-sentence hallway retellability.** A soft check for the title, abstract, and conclusion: could a physicist
+  in a neighbouring field retell the central surprise to a colleague in one plain sentence with no undefined
+  symbols?
+
+Two genre boundaries where physics papers part ways with entertainment storytelling:
+- **Never withhold the answer for suspense.** State the main result plainly in the abstract and early
+  introduction; let the counterintuitive result itself open the next question (*why does it hold, and how does
+  the mechanism work?*).
+- **Contrast over hype.** Punch comes from a sharp physical or mathematical contrast under exact hypotheses---never
+  from hype adjectives (*striking, shocking, revolutionary*) or from loosening theorem quantifiers and scope for
+  storytelling effect.
 
 ---
 

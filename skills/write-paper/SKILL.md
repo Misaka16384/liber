@@ -46,7 +46,7 @@ Turns derivation notes, authority documents (scope, red lines, numerical protoco
 At the **briefing stop** (`.workflow/01_briefing.md`, `01_literature_map.md`), in the author's language:
 1. Give the core information of the briefing: results with their evidence and scope, the literature (lineage, neighbouring work, concurrent work), limits and red lines, the open questions. **No storyline, no recommendation yet.**
 2. Ask for the author's idea and let them speak first.
-3. Then give your own view: what supports or weakens their idea, what history the introduction would need, likely referee objections, alternatives you see.
+3. Then give your own view: what supports or weakens their idea, what history the introduction would need (linked by conflict or consequence, not "and then"), whether the core point retells in one symbol-free sentence, likely referee objections, alternatives you see.
 4. Discuss until you agree. Write the agreed points, including what was decided against and why, to `.workflow/01_discussion.md`, and run `auto` again.
 
 At the **confirmation stop**, show the story (`01_story.md`, including the choices under "Filled in by the AI") and the decision record (`01_decisions.json`: each decision with what it rests on). When the author confirms or has edited them, run `auto` again: they are locked and writing starts.
